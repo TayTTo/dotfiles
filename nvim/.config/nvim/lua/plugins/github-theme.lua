@@ -27,6 +27,6 @@ return {
 				},
 			}
 		})
-		vim.cmd('colorscheme github_light_default')
+		vim.cmd('colorscheme github_dark_default')
 	end,
 }
